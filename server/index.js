@@ -13,6 +13,14 @@ app.post('/contact', (req, res) => {
   const name = (req.body.name || '').trim();
   const email = (req.body.email || '').trim();
   const message = (req.body.message || '').trim();
+  const companyWebsite = (req.body.companyWebsite || '').trim();
+  const formLoadedAt = Number(req.body.formLoadedAt);
+  const elapsedMs = Date.now() - formLoadedAt;
+
+  // Silently accept likely bot submissions without forwarding them to support.
+  if (companyWebsite || !Number.isFinite(formLoadedAt) || elapsedMs < 3000) {
+    return res.json({ ok: true });
+  }
 
   if (!name || !email || !message) {
     return res.status(400).json({ ok: false, error: 'Please fill in your name, email and message.' });
