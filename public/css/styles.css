@@ -866,3 +866,15 @@ img {
     gap: 8px 16px;
   }
 }
+
+
+/* Contact form spam trap: keep it out of the visual and keyboard flow,
+   but do not use display:none or type=hidden (which bots may skip). */
+.form-trap {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
