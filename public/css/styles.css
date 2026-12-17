@@ -1,4 +1,20 @@
-@font-face {\n  font-family: 'Inter';\n  src: url('../fonts/inter-latin-400-normal.woff2') format('woff2');\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n}\n\n@font-face {\n  font-family: 'Inter';\n  src: url('../fonts/inter-latin-700-normal.woff2') format('woff2');\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n}\n\n/* Calico Media marketing site */
+@font-face {
+  font-family: 'Inter';
+  src: url('../fonts/inter-latin-400-normal.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../fonts/inter-latin-700-normal.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* Calico Media marketing site */
 
 :root {
   --ink: #1f1a17;
