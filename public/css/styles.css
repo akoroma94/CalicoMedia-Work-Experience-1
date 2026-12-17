@@ -833,13 +833,21 @@ img {
   }
 
   .hero .hero-inner {
-    flex-wrap: wrap;
+    flex-direction: column-reverse;
+    align-items: stretch;
+    gap: 32px;
+  }
+
+  .hero .hero-text {
+    width: 100%;
+    flex: none;
   }
 
   .hero .hero-media {
     width: 100%;
     max-width: 600px;
     flex-shrink: 1;
+    align-self: center;
   }
 }
 
